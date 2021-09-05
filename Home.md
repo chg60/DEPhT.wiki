@@ -1,5 +1,5 @@
 # Index
-* [What is DEPhT?]()
+* [What is DEPhT?](https://github.com/chg60/DEPhT/wiki/What-is-DEPhT%3F)
 * [Installation]()
   * [MacOS]()
   * [Linux]()
