@@ -1,6 +1,6 @@
 # Installation
 
-Go to the [DEPhT homepage](https://github.com/chg60/DEPhT.git) to see how to install using Anaconda. This is by far the easiest approach on MacOS and Linux. Depending on the Anaconda version, it may or may not work on Windows.
+Go to the [DEPhT homepage](https://github.com/chg60/DEPhT.git) to see how to install using Anaconda. This is by far the easiest approach on MacOS and Linux. Depending on the Anaconda version, it may or may not work on Windows. Aside from its simplicity, the Anaconda approach will compile dependencies better able to use your computer's resources, which means DEPhT will run faster.
 
 # MacOS
 
