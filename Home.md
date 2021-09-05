@@ -1,7 +1,3 @@
-# Disclaimer
-
-These pages may not always be perfectly up-to-date. However, they should represent a useful guide to installation and use of DEPhT.
-
 # Index
 * [What is DEPhT?]()
 * [Installation]()
@@ -15,3 +11,6 @@ These pages may not always be perfectly up-to-date. However, they should represe
 * [Understanding the outputs]()
 * [Training new models]()
 * [References]()
+
+# Disclaimer
+These pages may not always be perfectly up-to-date. However, they should represent a useful guide to installation and use of DEPhT.
